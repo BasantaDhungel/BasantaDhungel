@@ -23,16 +23,22 @@ Other: Git, GitHub, REST APIs
 Projects :
 
 Trading Journal Web App: A web application built with JavaScript, HTML, and CSS to track daily profit and loss, trade history, win rates, and trading notes. Includes a monthly calendar, performance dashboard, equity curve, and JSON import/export.
+
 Stock Exchange Application: A trading simulation platform using React, C#, .NET, and Yahoo Finance API.
+
 Snapshot Engine: A Windows application for backing up and restoring files and system settings using C# and WPF.
+
 Flappy Bird Recreation: A 2D arcade game built with Unity and C#.
+
 Book Store Management System: A Java application for managing books, inventory, and customer accounts.
+
 Life Insurance Rates Manager: A Java application for managing insurance quotes and calculating rates.
 
 
 Contact Me :
 
 Email: Basantadhungel12@gmail.com
+
 LinkedIn: linkedin.com/in/BasantaDhungel
 
 
