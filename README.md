@@ -15,7 +15,7 @@ Web Development: HTML, CSS, React.js
 
 Frameworks & Tools: .NET Core, .NET WPF, Unity
 
-Databases: SQL Server
+Databases:SQL Server, localStorage, JSON
 
 Other: Git, GitHub, REST APIs
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________
