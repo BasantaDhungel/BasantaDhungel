@@ -5,6 +5,8 @@ I'm a Computer Science student at Franklin University, currently working toward 
 📍 Location: Columbus, Ohio
 
 
+
+
 Skills & Technologies:
 
 Languages: Java, Python, C#, JavaScript
