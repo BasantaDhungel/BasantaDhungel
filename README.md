@@ -10,9 +10,13 @@ I'm a Computer Science student at Franklin University, currently working toward 
 Skills & Technologies:
 
 Languages: Java, Python, C#, JavaScript
+
 Web Development: HTML, CSS, React.js
+
 Frameworks & Tools: .NET Core, .NET WPF, Unity
+
 Databases: SQL Server
+
 Other: Git, GitHub, REST APIs
 
 
