@@ -4,6 +4,7 @@ I'm a Computer Science student at Franklin University, currently working toward 
 
 📍 Location: Columbus, Ohio
 
+
 Skills & Technologies
 
 Languages: Java, Python, C#, JavaScript
@@ -12,7 +13,8 @@ Frameworks & Tools: .NET Core, .NET WPF, Unity
 Databases: SQL Server
 Other: Git, GitHub, REST APIs
 
-Projects
+
+Projects :
 
 Trading Journal Web App: A web application built with JavaScript, HTML, and CSS to track daily profit and loss, trade history, win rates, and trading notes. Includes a monthly calendar, performance dashboard, equity curve, and JSON import/export.
 Stock Exchange Application: A trading simulation platform using React, C#, .NET, and Yahoo Finance API.
@@ -22,7 +24,7 @@ Book Store Management System: A Java application for managing books, inventory, 
 Life Insurance Rates Manager: A Java application for managing insurance quotes and calculating rates.
 
 
-Contact Me
+Contact Me :
 
 Email: Basantadhungel12@gmail.com
 LinkedIn: linkedin.com/in/BasantaDhungel
