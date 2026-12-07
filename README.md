@@ -3,7 +3,7 @@
 I'm a Computer Science student at Franklin University, currently working toward my Bachelor's degree (Expected May 2027). I enjoy building applications, solving problems, and learning new technologies.
 
 📍 Location: Columbus, Ohio
-
+_______________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 
 
@@ -18,7 +18,7 @@ Frameworks & Tools: .NET Core, .NET WPF, Unity
 Databases: SQL Server
 
 Other: Git, GitHub, REST APIs
-
+_______________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 Projects :
 
@@ -33,7 +33,7 @@ Flappy Bird Recreation: A 2D arcade game built with Unity and C#.
 Book Store Management System: A Java application for managing books, inventory, and customer accounts.
 
 Life Insurance Rates Manager: A Java application for managing insurance quotes and calculating rates.
-
+_______________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 Contact Me :
 
